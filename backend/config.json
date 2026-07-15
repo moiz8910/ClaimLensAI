@@ -1,0 +1,56 @@
+{
+  "room_rent_limit_tier1": 5000,
+  "room_rent_limit_tier2": 3000,
+  "room_rent_limit_tier3": 1500,
+  "icu_rent_multiplier": 2.0,
+  "copay": 0.10,
+  "deductible": 5000,
+  "waiting_periods": {
+    "initial": 30,
+    "maternity": 270,
+    "pre_existing_disease": 730,
+    "specific_diseases": {
+      "cataract": 730,
+      "hernia": 730,
+      "joint_replacement": 730,
+      "cholelithiasis": 730
+    }
+  },
+  "non_payable_items": [
+    "gloves",
+    "mask",
+    "ppe kit",
+    "sanitizer",
+    "thermometer",
+    "diet charges",
+    "admission fee",
+    "registration fee",
+    "laundry",
+    "attendant charges",
+    "extra bed",
+    "diapers",
+    "baby food",
+    "tissue paper",
+    "toiletries",
+    "oxygen cylinder mask",
+    "cotton",
+    "spirit"
+  ],
+  "fraud_rules": {
+    "identity_variance_threshold": 15.0,
+    "high_risk_hospitals": ["XYZ Clinic", "FakeCare Hospital"],
+    "suspicious_diagnoses": ["general weakness", "fever of unknown origin"]
+  },
+  "claim_type_specific": {
+    "PRE_HOSP": {
+      "max_days": 30
+    },
+    "POST_HOSP": {
+      "max_days": 60
+    },
+    "MATERNITY": {
+      "normal_delivery_limit": 50000,
+      "c_section_limit": 75000
+    }
+  }
+}

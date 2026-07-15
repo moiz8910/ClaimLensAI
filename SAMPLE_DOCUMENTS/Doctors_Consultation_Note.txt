@@ -1,0 +1,13 @@
+=== CITY CARDIAC CARE CLINIC - MEDICAL NOTES ===
+ISSUING AUTHORITY: OFFICIAL RECOGNIZED PORTAL NETWORK
+--------------------------------------------------
+
+DOCUMENT TYPE: Clinical Consultation Summary & Medical History
+ATTENDING PHYSICIAN SPECIALIST: Dr. Sameer K. Deshmukh (M.D., DM Cardiology)
+MEDICAL REGISTRATION CODE: MCI/2004/09/3321
+PRIMARY PRESENTING SYMPTOMS: Severe retrosternal chest pain, acute dyspnea, diaphoresis
+CLINICAL ASSESSMENT DIAGNOSIS: Acute Myocardial Infarction (STEMI)
+ASSOCIATED CLASS CLASSIFICATION CODE: ICD-10-CM: I21.9
+
+--------------------------------------------------
+VERIFICATION SECURE KEY: TRACE-ID-998245101-SECURE

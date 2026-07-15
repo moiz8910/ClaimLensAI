@@ -1,0 +1,13 @@
+=== UNIQUE IDENTIFICATION AUTHORITY OF INDIA ===
+ISSUING AUTHORITY: OFFICIAL RECOGNIZED PORTAL NETWORK
+--------------------------------------------------
+
+DOCUMENT TYPE: Aadhaar Identity Verification
+FULL NAME: Arjun V. Malhotra
+GENDER / लिंग: Male / पुरुष
+DATE OF BIRTH / DOB: 14/05/1985
+AADHAAR NUMBER / आधार: 4005 4591 8206
+ADDRESS / पता: Flat 402, Skyline Residency, Powai, Mumbai - 400076
+
+--------------------------------------------------
+VERIFICATION SECURE KEY: TRACE-ID-998245101-SECURE

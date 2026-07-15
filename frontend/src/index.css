@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply text-midnight-navy bg-white antialiased;
+    font-feature-settings: "cv02", "cv03", "cv04", "gray";
+  }
+}
+
+@layer components {
+  .glass {
+    @apply bg-white/70 backdrop-blur-md border border-white/20 shadow-sm;
+  }
+  
+  .btn-primary {
+    @apply bg-trust-blue text-white px-6 py-2.5 rounded-lg font-medium transition-all hover:scale-105 active:scale-95 shadow-md hover:shadow-lg;
+  }
+  
+  .btn-outline {
+    @apply border border-slate-200 text-midnight-navy px-6 py-2.5 rounded-lg font-medium transition-all hover:scale-105 active:scale-95 hover:bg-slate-50;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-slate-50;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-300 rounded-full hover:bg-slate-400 transition-colors;
+}
+
+/* Animations */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}

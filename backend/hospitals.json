@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "name": "Apollo Hospitals",
+    "address": "Sarita Vihar, Delhi Mathura Road",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "latitude": 28.5355,
+    "longitude": 77.2741,
+    "active": true,
+    "insurance_agreements": ["Universal Shield Health Insurance", "Care Health Insurance", "Star Health"],
+    "cashlessEnabled": true
+  },
+  {
+    "id": 2,
+    "name": "Fortis Hospital",
+    "address": "154/9, Bannerghatta Road, Opposite IIM-B",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "latitude": 12.9234,
+    "longitude": 77.5989,
+    "active": true,
+    "insurance_agreements": ["Care Health Insurance", "HDFC Ergo General Insurance"],
+    "cashlessEnabled": true
+  },
+  {
+    "id": 3,
+    "name": "Max Super Speciality Hospital",
+    "address": "1 & 2, Press Enclave Road, Saket",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "latitude": 28.5273,
+    "longitude": 77.2104,
+    "active": true,
+    "insurance_agreements": ["Universal Shield Health Insurance", "Max Bupa Health Insurance"],
+    "cashlessEnabled": true
+  },
+  {
+    "id": 4,
+    "name": "Manipal Hospital",
+    "address": "98, HAL Old Airport Road, Kodihalli",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "latitude": 12.9592,
+    "longitude": 77.6444,
+    "active": true,
+    "insurance_agreements": ["Universal Shield Health Insurance", "Star Health", "Care Health Insurance"],
+    "cashlessEnabled": true
+  },
+  {
+    "id": 5,
+    "name": "Medanta - The Medicity",
+    "address": "CH Baktawar Singh Road, Sector 38",
+    "city": "Gurugram",
+    "state": "Haryana",
+    "latitude": 28.4231,
+    "longitude": 77.0401,
+    "active": true,
+    "insurance_agreements": ["HDFC Ergo General Insurance", "Care Health Insurance", "Star Health"],
+    "cashlessEnabled": true
+  },
+  {
+    "id": 6,
+    "name": "Kokilaben Dhirubhai Ambani Hospital",
+    "address": "Rao Saheb Achutrao Patwardhan Marg, Four Bungalows, Andheri West",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "latitude": 19.1311,
+    "longitude": 72.8252,
+    "active": true,
+    "insurance_agreements": ["Universal Shield Health Insurance", "Care Health Insurance", "HDFC Ergo General Insurance"],
+    "cashlessEnabled": true
+  },
+  {
+    "id": 7,
+    "name": "KIMS Hospitals",
+    "address": "1-8-31/1, Minister Road, Krishna Nagar Colony, Begumpet",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "latitude": 17.4334,
+    "longitude": 78.4795,
+    "active": true,
+    "insurance_agreements": ["Universal Shield Health Insurance", "Star Health"],
+    "cashlessEnabled": true
+  },
+  {
+    "id": 9,
+    "name": "Lokmanya Nagr Nigdi",
+    "address": "Sector 27, Tilak Road, Sector No 24, Pradhikaran, Nigdi, Pune, Pimpri-Chinchwad, Maharashtra 411044",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "latitude": 18.6472,
+    "longitude": 73.7719,
+    "active": true,
+    "insurance_agreements": ["Universal Shield Health Insurance", "Care Health Insurance", "Star Health"],
+    "cashlessEnabled": true
+  },
+  {
+    "id": 10,
+    "name": "Shree Swami Samarth Hospital & Medical",
+    "address": "Bhoirwadi Rd, above Hitachi ATM, Phase 3, Hinjawadi Rajiv Gandhi Infotech Park, Hinjawadi, Bhoirwadi, Maharashtra 411057",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "latitude": 18.5913,
+    "longitude": 73.7389,
+    "active": true,
+    "insurance_agreements": ["Universal Shield Health Insurance", "Care Health Insurance", "Star Health"],
+    "cashlessEnabled": true
+  }
+]

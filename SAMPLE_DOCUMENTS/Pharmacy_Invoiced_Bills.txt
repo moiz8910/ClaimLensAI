@@ -1,0 +1,11 @@
+=== CITY CARDIAC CARE IN-HOUSE PHARMACY ===
+ISSUING AUTHORITY: OFFICIAL RECOGNIZED PORTAL NETWORK
+--------------------------------------------------
+
+DOCUMENT TYPE: Emergency Room Pharmacy Dispensation Receipt
+INVOICED TO ACCOUNT: Patient ID: CC-2026-8854
+DISPENSED MEDICATIONS: Ticagrelor 90mg, Aspirin 150mg, Atorvastatin 80mg, Heparin Injection
+TOTAL INVOICED AMOUNT BALANCE: INR 4,850.00
+
+--------------------------------------------------
+VERIFICATION SECURE KEY: TRACE-ID-998245101-SECURE

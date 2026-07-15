@@ -1,0 +1,201 @@
+{
+  "_comment": "IRDAI-Compliant Indian Health Insurance Rule Engine Configuration. No hardcoding in code — all rules driven from here.",
+
+  "waiting_periods": {
+    "initial_days": 30,
+    "ped_months": 48,
+    "specific_disease_months": 24,
+    "maternity_months": 36,
+    "joint_replacement_months": 24,
+    "cataract_months": 24,
+    "hernia_months": 24,
+    "cholelithiasis_months": 24,
+    "varicose_vein_months": 24,
+    "sinusitis_months": 12,
+    "domiciliary_months": 0,
+    "daycare_months": 0
+  },
+
+  "room_rent_limits": {
+    "standard": {
+      "normal_ward": 2000,
+      "single_ac_room": 4000,
+      "twin_sharing_room": 3000,
+      "icu": 6000
+    },
+    "mid": {
+      "normal_ward": 4000,
+      "single_ac_room": 8000,
+      "twin_sharing_room": 6000,
+      "icu": 12000
+    },
+    "premium": {
+      "normal_ward": 6000,
+      "single_ac_room": 12000,
+      "twin_sharing_room": 10000,
+      "icu": 20000
+    },
+    "gipsa_network_extra": 2000,
+    "corporate_buffer_extra_room": 2000,
+    "corporate_buffer_extra_icu": 3000
+  },
+
+  "non_payable_items": [
+    "registration_charges",
+    "admission_kit",
+    "hand_wash",
+    "sanitizer",
+    "gloves",
+    "masks",
+    "ppkit",
+    "attendant_charges",
+    "telephone_charges",
+    "canteen_charges",
+    "laundry",
+    "ayush_surcharge",
+    "service_charges",
+    "mortuary_charges",
+    "cosmetic_procedures",
+    "vitamins_supplements",
+    "food_charges",
+    "ambulance_above_limit"
+  ],
+
+  "copay_rules": {
+    "standard": 0.0,
+    "senior_citizen": 0.2,
+    "non_network": 0.2,
+    "specific_disease_after_waiting": 0.0,
+    "domiciliary": 0.0,
+    "post_hosp": 0.0,
+    "pre_hosp": 0.0
+  },
+
+  "deductibles": {
+    "standard": 0,
+    "super_topup_threshold": 500000
+  },
+
+  "claim_type_rules": {
+    "CASHLESS": {
+      "requires_network_hospital": true,
+      "requires_preauth": true,
+      "preauth_validity_hours": 48,
+      "concurrent_review_days": 3,
+      "max_enhancement_requests": 2
+    },
+    "REIMBURSEMENT": {
+      "requires_network_hospital": false,
+      "submission_days_limit": 30,
+      "requires_original_bills": true,
+      "requires_discharge_summary": true,
+      "requires_cancelled_cheque": true
+    },
+    "PRE_HOSP": {
+      "days_before_admission": 30,
+      "requires_parent_claim": true,
+      "covered_expenses": ["diagnostics", "medicines", "specialist_consultation"]
+    },
+    "POST_HOSP": {
+      "days_after_discharge": 60,
+      "requires_parent_claim": true,
+      "covered_expenses": ["follow_up_consultations", "medicines", "physiotherapy"]
+    },
+    "DAYCARE": {
+      "minimum_stay_hours": 0,
+      "maximum_stay_hours": 24,
+      "requires_network_hospital": true,
+      "approved_procedures_list_applies": true
+    },
+    "DOMICILIARY": {
+      "requires_hospitalization_justification": true,
+      "bed_availability_check": true,
+      "max_coverage_days": 30
+    },
+    "OPD": {
+      "sub_limit_per_year": 10000,
+      "high_volume_threshold_visits": 12,
+      "covered_items": ["consultation", "diagnostics", "pharmacy"]
+    },
+    "CRITICAL_ILLNESS": {
+      "survival_period_days": 30,
+      "lump_sum_payout": true,
+      "diagnosis_verification_required": true,
+      "covered_conditions": [
+        "cancer", "heart_attack", "stroke", "kidney_failure",
+        "major_organ_transplant", "multiple_sclerosis", "paralysis",
+        "coronary_artery_bypass_surgery", "aorta_surgery"
+      ]
+    },
+    "ACCIDENTAL_MEDICAL": {
+      "requires_police_fir": true,
+      "third_party_liability_check": true,
+      "subrogation_applicable": true
+    },
+    "MATERNITY": {
+      "waiting_period_months": 36,
+      "covered_types": ["normal_delivery", "caesarean", "complications"],
+      "newborn_coverage_days": 90,
+      "newborn_coverage_amount_percent": 0.1
+    },
+    "PERSONAL_ACCIDENT": {
+      "disability_assessment_required": true,
+      "compensation_table_applies": true,
+      "permanent_total_disability_pct": 1.0,
+      "permanent_partial_disability_max_pct": 0.75,
+      "temporary_total_disability_weekly_benefit": true
+    }
+  },
+
+  "network_tiers": {
+    "GIPSA_NETWORK": {
+      "discount_pct": 0.0,
+      "room_rent_multiplier": 1.0,
+      "priority_level": 1
+    },
+    "PPN_TIER_1": {
+      "discount_pct": 0.0,
+      "room_rent_multiplier": 0.9,
+      "priority_level": 2
+    },
+    "PREFERRED_NETWORK": {
+      "discount_pct": 0.1,
+      "room_rent_multiplier": 0.8,
+      "priority_level": 3
+    },
+    "NON_NETWORK": {
+      "copay_override": 0.2,
+      "reimbursement_only": true,
+      "priority_level": 4
+    }
+  },
+
+  "fraud_detection_thresholds": {
+    "identity_variance_pct": 15.0,
+    "risk_score_flag": 60,
+    "risk_score_block": 80,
+    "duplicate_claim_window_days": 90,
+    "billing_outlier_pct": 150
+  },
+
+  "irdai_compliance": {
+    "cashless_preauth_turnaround_minutes": 120,
+    "cashless_final_auth_turnaround_minutes": 60,
+    "reimbursement_settlement_days": 30,
+    "query_response_days": 15,
+    "grievance_resolution_days": 30
+  },
+
+  "settlement_formula": {
+    "approved_amount": "total_claimed - non_payable_total - (copay_rate * total_claimed) - deductible",
+    "proportionate_deduction_applies": true,
+    "room_rent_proportionate": "if actual_room_rent > allowed_room_rent: all_associated_charges *= (allowed_room_rent / actual_room_rent)"
+  },
+
+  "ped_disease_keywords": [
+    "cataract", "hernia", "joint replacement", "cholelithiasis",
+    "gallstone", "gallbladder", "varicose vein", "sinusitis",
+    "hydrocele", "piles", "fistula", "pilonidal sinus", "hysterectomy",
+    "prolapsed disc", "deviated nasal septum", "tonsil", "adenoid"
+  ]
+}
